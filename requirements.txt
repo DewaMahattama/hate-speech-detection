@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+scipy
+joblib
+PySastrawi
+imbalanced-learn
+matplotlib
+seaborn
